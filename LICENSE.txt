@@ -1,0 +1,45 @@
+MINIATURA STUDIO — Skill de Claude
+Creado por Pedro Hernández
+
+================================================================
+LICENCIA DE USO
+================================================================
+
+Este skill se distribuye gratuitamente para uso personal,
+educativo y comunitario.
+
+✅ PERMITIDO:
+- Uso personal para tus propias miniaturas de YouTube
+- Uso comercial dentro de tu propia marca/agencia/canal
+- Compartir el skill tal cual con tu comunidad
+- Modificar el skill para uso personal
+- Mencionar el skill en cursos, tutoriales y videos
+
+❌ NO PERMITIDO:
+- Vender este skill como producto propio
+- Republicar el skill bajo otra autoría
+- Quitar los créditos al autor en redistribuciones públicas
+
+📌 ATRIBUCIÓN REQUERIDA:
+Al compartir, mencionar o redistribuir, incluir:
+"Skill creado por Pedro Hernández"
+
+================================================================
+DESCARGO DE RESPONSABILIDAD
+================================================================
+
+Este skill se proporciona "TAL CUAL", sin garantías de ningún
+tipo. El autor no es responsable del rendimiento de las
+miniaturas producidas ni de los resultados (CTR, vistas) en
+YouTube.
+
+Las fuentes tipográficas recomendadas provienen de Google Fonts
+y están sujetas a la SIL Open Font License (OFL):
+https://scripts.sil.org/OFL
+
+Las imágenes generadas con herramientas de IA (Higgsfield u
+otras) quedan sujetas a los términos de dichos servicios.
+
+================================================================
+© 2026 Pedro Hernández. Derechos reservados sobre el contenido
+original (workflows, prompts, frameworks, knowledge base).

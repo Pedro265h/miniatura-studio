@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!--
+  TEMPLATE BASE — MINIATURA YOUTUBE 1280x720
+  Layout L1: sujeto a la derecha, texto a la izquierda.
+  Reemplaza:
+    - --bg-1/--bg-2/--accent  : paleta (KB_02 §5)
+    - .bg-img background-image : imagen de fondo (data URI base64) — opcional
+    - .subject src            : sujeto recortado (data URI base64 PNG transparente)
+    - .headline               : 3-5 palabras, una .key dominante
+  Fuente: usa una familia heavy embebida o instalada. Por defecto Anton vía
+  Google Fonts (en producción, EMBÉBELA en base64 para render offline).
+-->
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-1:    #0B1020;
+    --bg-2:    #141B33;
+    --accent:  #FFD400;
+    --accent2: #FF3B30;
+    --text:    #FFFFFF;
+    --outline: #000000;
+    --f-display: 'Anton', Impact, 'Arial Narrow Bold', sans-serif;
+    --safe: 60px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #000; }
+
+  .thumb {
+    width: 1280px; height: 720px; position: relative; overflow: hidden;
+    background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+    font-family: var(--f-display);
+  }
+
+  .bg-img {
+    position: absolute; inset: 0;
+    background-size: cover; background-position: center;
+    /* background-image: url('data:image/jpeg;base64,...');  <- opcional */
+  }
+  .bg-img::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.12) 60%);
+  }
+
+  .glow {
+    position: absolute; width: 640px; height: 640px; border-radius: 50%;
+    right: -60px; bottom: -140px;
+    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+    opacity: .50; filter: blur(24px);
+  }
+
+  .subject {
+    position: absolute; right: 0; bottom: 0; height: 100%;
+    filter: drop-shadow(0 0 20px rgba(0,0,0,.65));
+    /* src se inyecta como data URI PNG transparente */
+  }
+
+  .text-block {
+    position: absolute; left: var(--safe); top: 50%;
+    transform: translateY(-50%); max-width: 62%;
+  }
+  .headline {
+    font-size: 150px; line-height: .9; text-transform: uppercase;
+    color: var(--text);
+    -webkit-text-stroke: 8px var(--outline);
+    paint-order: stroke fill;
+    text-shadow: 7px 7px 0 var(--outline);
+  }
+  .headline .key { color: var(--accent); display: block; }
+
+  .badge {
+    position: absolute; left: var(--safe); top: var(--safe);
+    background: var(--accent2); color: #fff;
+    font-size: 34px; padding: 8px 22px; border-radius: 10px;
+    transform: rotate(-4deg); -webkit-text-stroke: 0;
+  }
+</style>
+</head>
+<body>
+  <div class="thumb" id="thumb">
+    <div class="bg-img"></div>
+    <div class="glow"></div>
+    <!-- <img class="subject" src="data:image/png;base64,..." alt=""> -->
+    <div class="text-block">
+      <div class="headline">
+        ESTO
+        <span class="key">CAMBIA</span>
+        TODO
+      </div>
+    </div>
+    <!-- <div class="badge">2026</div> -->
+  </div>
+</body>
+</html>
